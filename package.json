@@ -1,0 +1,9 @@
+{
+  "name": "supernova-study-party",
+  "version": "1.0.0",
+  "description": "Space-themed study party game with its own multiplayer server. No dependencies.",
+  "main": "server.js",
+  "scripts": { "start": "node server.js" },
+  "engines": { "node": ">=18" },
+  "license": "MIT"
+}
